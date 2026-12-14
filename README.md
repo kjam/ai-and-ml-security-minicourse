@@ -32,7 +32,9 @@ This work is licensed under a
 
 To install locally, please follow these steps:
 
-First, install [ollama](https://ollama.com/) and download a few [llamafiles](https://docs.mozilla.ai/llamafile/getting-started/pre-built-llamafiles). Make sure you can run those first by following the respective documentation. Once your models are working, get your Python environment set up by following one of the  
+#### Ollama Software + llamafiles
+
+First, install [ollama](https://ollama.com/) for your operating system. You should be able then to run the ollama server in the background (either it will start automatically, or you can use the command line arguments to start). Then, download a few [llamafiles](https://docs.mozilla.ai/llamafile/getting-started/pre-built-llamafiles). Make sure you can run those first by following the respective documentation. Once your models are working, get your Python environment set up by following one of the  
 
 #### Python setup: (Recommended) Using pixi
 
